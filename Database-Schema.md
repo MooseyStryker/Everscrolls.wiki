@@ -56,3 +56,38 @@ This document outlines the Create, Read, Update, and Delete (CRUD) operations fo
 - **Delete (DELETE)**: Deletes a note by ID. Returns a success message.
   - Request Parameter: `id (integer)`
   - Response: `{ message: string }`
+## noteBody
+
+- **Create (POST)**: Creates a new note body. Returns the new note body object.
+  - Request Body: `{ note_id: integer, body: string }`
+  - Response: `{ id: integer, note_id: integer, body: string, created_at: timestamp, updated_at: timestamp }`
+
+- **Read (GET)**: Retrieves a note body by ID. Returns the note body object.
+  - Request Parameter: `id (integer)`
+  - Response: `{ id: integer, note_id: integer, body: string, created_at: timestamp, updated_at: timestamp }`
+
+- **Update (PUT)**: Updates a note body by ID. Returns the updated note body object.
+  - Request Body: `{ id: integer, note_id?: integer, body?: string }`
+  - Response: `{ id: integer, note_id: integer, body: string, created_at: timestamp, updated_at: timestamp }`
+
+- **Delete (DELETE)**: Deletes a note body by ID. Returns a success message.
+  - Request Parameter: `id (integer)`
+  - Response: `{ message: string }`
+
+## tasks
+
+- **Create (POST)**: Creates a new task. Returns the new task object.
+  - Request Body: `{ note_id: integer, description: text, due_date: string }`
+  - Response: `{ id: integer, note_id: integer, description: text, due_date: string }`
+
+- **Read (GET)**: Retrieves a task by ID. Returns the task object.
+  - Request Parameter: `id (integer)`
+  - Response: `{ id: integer, note_id: integer, description: text, due_date: string }`
+
+- **Update (PUT)**: Updates a task by ID. Returns the updated task object.
+  - Request Body: `{ id: integer, note_id?: integer, description?: text, due_date?: string }`
+  - Response: `{ id: integer, note_id: integer, description: text, due_date: string }`
+
+- **Delete (DELETE)**: Deletes a task by ID. Returns a success message.
+  - Request Parameter: `id (integer)`
+  - Response: `{ message: string }`
