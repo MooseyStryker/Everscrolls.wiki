@@ -1,5 +1,4 @@
 <img width="1745" alt="everscrolls_schema" src="https://github.com/MooseyStryker/Everscrolls/assets/143639840/f867b489-ce83-4a62-8740-cdb9a0b568e0">
-
 # Database Schema CRUD Operations
 
 This document outlines the Create, Read, Update, and Delete (CRUD) operations for each table in our database schema.
@@ -15,7 +14,7 @@ This document outlines the Create, Read, Update, and Delete (CRUD) operations fo
   - Response: `{ id: integer, username: string, first_name: string, last_name: string, email: string, role: string, created_at: timestamp }`
 
 - **Update (PUT)**: Updates a user by ID. Returns the updated user object.
-  - Request Body: `{ id: integer, username?: string, first_name?: string, last_name?: string, email?: string, password?: string, role?: string }`
+  - Request Body: `{ id: integer, username: string, first_name: string, last_name: string, email: string, password: string, role: string }`
   - Response: `{ id: integer, username: string, first_name: string, last_name: string, email: string, role: string, created_at: timestamp }`
 
 - **Delete (DELETE)**: Deletes a user by ID. Returns a success message.
@@ -32,7 +31,7 @@ This document outlines the Create, Read, Update, and Delete (CRUD) operations fo
   - Response: `{ id: integer, user_id: integer, notebook_name: string, created_at: timestamp, updated_at: timestamp }`
 
 - **Update (PUT)**: Updates a notebook by ID. Returns the updated notebook object.
-  - Request Body: `{ id: integer, user_id?: integer, notebook_name?: string }`
+  - Request Body: `{ id: integer, user_id: integer, notebook_name: string }`
   - Response: `{ id: integer, user_id: integer, notebook_name: string, created_at: timestamp, updated_at: timestamp }`
 
 - **Delete (DELETE)**: Deletes a notebook by ID. Returns a success message.
@@ -50,7 +49,7 @@ This document outlines the Create, Read, Update, and Delete (CRUD) operations fo
   - Response: `{ id: integer, creator_id: integer, notebook_id: integer, title: string, trash: boolean, created_at: timestamp, updated_at: timestamp }`
 
 - **Update (PUT)**: Updates a note by ID. Returns the updated note object.
-  - Request Body: `{ id: integer, creator_id?: integer, notebook_id?: integer, title?: string, trash?: boolean }`
+  - Request Body: `{ id: integer, creator_id: integer, notebook_id: integer, title: string, trash: boolean }`
   - Response: `{ id: integer, creator_id: integer, notebook_id: integer, title: string, trash: boolean, created_at: timestamp, updated_at: timestamp }`
 
 - **Delete (DELETE)**: Deletes a note by ID. Returns a success message.
@@ -67,7 +66,7 @@ This document outlines the Create, Read, Update, and Delete (CRUD) operations fo
   - Response: `{ id: integer, note_id: integer, body: string, created_at: timestamp, updated_at: timestamp }`
 
 - **Update (PUT)**: Updates a note body by ID. Returns the updated note body object.
-  - Request Body: `{ id: integer, note_id?: integer, body?: string }`
+  - Request Body: `{ id: integer, note_id: integer, body: string }`
   - Response: `{ id: integer, note_id: integer, body: string, created_at: timestamp, updated_at: timestamp }`
 
 - **Delete (DELETE)**: Deletes a note body by ID. Returns a success message.
@@ -85,9 +84,10 @@ This document outlines the Create, Read, Update, and Delete (CRUD) operations fo
   - Response: `{ id: integer, note_id: integer, description: text, due_date: string }`
 
 - **Update (PUT)**: Updates a task by ID. Returns the updated task object.
-  - Request Body: `{ id: integer, note_id?: integer, description?: text, due_date?: string }`
+  - Request Body: `{ id: integer, note_id: integer, description: text, due_date: string }`
   - Response: `{ id: integer, note_id: integer, description: text, due_date: string }`
 
 - **Delete (DELETE)**: Deletes a task by ID. Returns a success message.
   - Request Parameter: `id (integer)`
   - Response: `{ message: string }`
+
